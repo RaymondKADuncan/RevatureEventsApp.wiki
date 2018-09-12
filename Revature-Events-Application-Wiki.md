@@ -59,9 +59,11 @@ Github Pages allows us to host our Angular front-end, allowing users to view and
 
 ## Back-End Implementation
 
+Our back-end consists of the remote relational database which is hosted through AWS RDS. This RDS is accessed through Spring Data which allows us to interact with the RDS through Java code. Spring Data then interacts with Spring MVC in order to provide methods accessing our data through HTTP requests which will then communicate with the Angular front-end.
+
 ### Relational Database
 
-Our Databases is hosted on Amazon's Relation Database System and consists of two main tables: User and Event. 
+Our Relation Database consists of two main tables: User and Event. 
 
 The Event table contains all information pertaining to events, these values are:
   * id: Unique Identifier for event
@@ -85,4 +87,13 @@ The User table contains information pertaining to the user, these values are:
 
 Here is a picture of our ERD showing the relationships of these tables and entities:
 ![ERD](https://s22.postimg.cc/t1ufu5bwh/Project_2_ERD.png)
+
+### Spring Data Implementation:
+  * **POJO Bean Entity Data**:
+  * **Repository Layer**:
+  * **Service Layer**:
+
+### Spring MVC Implementation:
+  * **Controller Layer**:
+
 ## Front-End Implementation
