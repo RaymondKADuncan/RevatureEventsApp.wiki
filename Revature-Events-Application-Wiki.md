@@ -10,11 +10,17 @@ Welcome to the wiki for our application. This wiki provides ample resources on u
 
 ### Maven
 
-### Spring
+### AWS RDS Instance
 
 ### AWS EC2 Instance
 
-### AWS RDS Instance
+### Spring
+
+### Angular
+
+### AWS S3 Bucket
+
+### Github Pages
 
 ## Back-End Implementation
 
