@@ -6,10 +6,16 @@ Welcome to the wiki for our application. This wiki provides ample resources on u
 
 ## Viewing and Navigating Application
 
-### EC2
-
 ## Structure of Application and Services Used
 
-## Back-End Structure and Implementation
+### Maven
 
-## Front-End Structure and Implementation
+### Spring
+
+### AWS EC2 Instance
+
+### AWS RDS Instance
+
+## Back-End Implementation
+
+## Front-End Implementation
