@@ -59,7 +59,8 @@ Github Pages allows us to host our Angular front-end, allowing users to view and
 
 ## Back-End Implementation
 
-* **Relational Database Implementation**:
+### Relational Database
+
 Our Databases is hosted on Amazon's Relation Database System and consists of two main tables: User and Event. 
 
 The Event table contains all information pertaining to events, these values are:
