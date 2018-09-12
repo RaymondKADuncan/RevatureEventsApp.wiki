@@ -6,15 +6,23 @@ Welcome to the wiki for our application. This wiki provides ample resources on u
 
 ## Viewing and Navigating Application
 
-* Access our application through Github Pages link: TOBEDETERMINED
+Access our application through Github Pages link: TOBEDETERMINED
 
 ### Create New Account/Log-In
 
+PLACEHOLDER: Creating an account is extremely simple. Once you login there is a log-in menu on upper right corner of screen, enter in same credentials you entered during account creation.
+
 ### View Events
+
+PLACEHOLDER: Upcoming and featured events can be viewed on front page. Maybe future options will allow you to choose order of events. Can hopefully eventually search for desired event.
 
 ### Create/Delete/Update Event
 
+PLACEHOLDER: Creating, deleting, and updating events can be done in event management view. To access this view do whatever you will have to do once implemented.
+
 ### Sign-Up for Event
+
+PLACEHOLDER: To sign-up for an event, click on desired event or perhaps there will be a sign-up button next to event. Can maybe subscribe to recurring events if eventually implemented.
 
 ### MORE TO BE ADDED ONCE WE DECIDE WHAT FINAL FUNCTIONALITIES WILL BE
 
