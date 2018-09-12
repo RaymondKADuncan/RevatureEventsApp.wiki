@@ -61,6 +61,7 @@ Github Pages allows us to host our Angular front-end, allowing users to view and
 
 * **Relational Database Implementation**:
 Our Databases is hosted on Amazon's Relation Database System and consists of two main tables: User and Event. 
+
 The Event table contains all information pertaining to events, these values are:
   * id: Unique Identifier for event
   * name: Name of event given by user that created it.
@@ -72,6 +73,7 @@ The Event table contains all information pertaining to events, these values are:
   * tags: Tags given to the event by event creator.
   * groups: Which groups event is visible to.
   * time: Time of event.
+
 The User table contains information pertaining to the user, these values are:
   * id: Unique Identifier for a user.
   * username: Contains username of user
@@ -79,6 +81,7 @@ The User table contains information pertaining to the user, these values are:
   * role: Determines whether user is moderator or not.
   * events: List of events user is currently subscribed to.
   * groups: What groups user is a part of.
+
 Here is a picture of our ERD showing the relationships of these tables and entities:
-![ERD](https://revaturepro.slack.com/messages/CCNJJQG6T/files/)
+
 ## Front-End Implementation
