@@ -1,2 +1,7 @@
 **Table of Contents:**
-[Connecting to EC2 Instance](https://github.com/RaymondKADuncan/RevatureEventsApp/wiki/Revature-Events-Application-Wiki#connecting-to-ec2-instance)
+
+* [Viewing and Navigating Application](https://github.com/RaymondKADuncan/RevatureEventsApp/wiki/Revature-Events-Application-Wiki#viewing-and-navigating-application)
+
+* [Application Structure and Services Used](https://github.com/RaymondKADuncan/RevatureEventsApp/wiki/Revature-Events-Application-Wiki#structure-of-application-and-services-used)
+
+* * [Maven](https://github.com/RaymondKADuncan/RevatureEventsApp/wiki/Revature-Events-Application-Wiki#maven)
