@@ -1,1 +1,0 @@
-http://ec2-54-208-38-230.compute-1.amazonaws.com:8080/RevEventsApp
