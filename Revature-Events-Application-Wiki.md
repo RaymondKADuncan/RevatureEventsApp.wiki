@@ -6,6 +6,18 @@ Welcome to the wiki for our application. This wiki provides ample resources on u
 
 ## Viewing and Navigating Application
 
+* Access our application through Github Pages link: TOBEDETERMINED
+
+### Create New Account/Log-In
+
+### View Events
+
+### Create/Delete/Update Event
+
+### Sign-Up for Event
+
+### MORE TO BE ADDED ONCE WE DECIDE WHAT FINAL FUNCTIONALITIES WILL BE
+
 ## Services Structure
 Our application consists of many services and frameworks in order to create a complete full stack web application.
 Here is a full detailed list of these services:
