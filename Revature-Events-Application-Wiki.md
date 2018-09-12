@@ -84,5 +84,5 @@ The User table contains information pertaining to the user, these values are:
   * groups: What groups user is a part of.
 
 Here is a picture of our ERD showing the relationships of these tables and entities:
-
+![ERD](https://s22.postimg.cc/t1ufu5bwh/Project_2_ERD.png)
 ## Front-End Implementation
