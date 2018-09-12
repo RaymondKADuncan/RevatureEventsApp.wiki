@@ -6,21 +6,27 @@ Welcome to the wiki for our application. This wiki provides ample resources on u
 
 ## Viewing and Navigating Application
 
-## Structure of Application and Services Used
+## Services Structure
+Our application consists of many services and frameworks in order to create a complete full stack web application.
+Here is a full detailed list of these services:
 
-### Maven
+* **AWS RDS Instance**:
 
-### AWS RDS Instance
+* **AWS S3 Bucket**:
 
-### AWS EC2 Instance
+* **AWS EC2 Instance**:
 
-### Spring
+  * **Tomcat**:
 
-### Angular
+  * **Jenkins**:
 
-### AWS S3 Bucket
+  * **Maven**:
 
-### Github Pages
+  * **Spring**:
+
+* **Angular**:
+
+* **Github Pages**:
 
 ## Back-End Implementation
 
