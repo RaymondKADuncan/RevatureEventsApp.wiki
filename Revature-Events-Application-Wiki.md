@@ -11,22 +11,27 @@ Our application consists of many services and frameworks in order to create a co
 Here is a full detailed list of these services:
 
 * **AWS RDS Instance**:
+We utilized Amazons Relational Database Service to host our data tables and entities used throughout our application. This is where user and event information is stored and accessed.
 
 * **AWS S3 Bucket**:
+Amazon's S3 Bucket is what we plan to use for user-uploaded photos, along with photos used throughout our web application. It provides an easy way to access and store photos.
 
 * **AWS EC2 Instance**:
+Our Amazon EC2 instance consists of our pipeline which is the backbone of our application. Our instance is running Linux which contains all of our drivers needed to run and host the application. This instance allows us to truly collaborate online by running and hosting our most current builds through Jenkins and Tomcat.
 
-  * **Tomcat**:
+  * **Tomcat**: 
+   Server used to host our pipeline through Jenkins.
 
-  * **Jenkins**:
+  * **Jenkins**: 
+   Jenkins allows us to create and manage our pipeline and integrate it through Github and Slack. It contains our Maven Project workspace uploaded onto Github and builds it. 
 
-  * **Maven**:
+* **Maven**: Our Maven project is the Java based back-end implementation utilizing the Spring framework.
 
-  * **Spring**:
+* **Spring**: The Spring framework, allows us to use the Spring-Data component for Hibernate OJDBC abstraction through Object Relational Mapping. We also use the Spring-MVC component for integration with our front-end utilizing HTTP requests.
 
-* **Angular**:
+* **Angular**: Angular is used to manage and implement our front-end through HTML, CSS, and TypeScript. Our Angular front-end connects to our back-end Maven project Pipeline through the EC2 instance hosted on Tomcat. 
 
-* **Github Pages**:
+* **Github Pages**: Github Pages allows us to host our Angular front-end, allowing users to view and interact with our application. 
 
 ## Back-End Implementation
 
