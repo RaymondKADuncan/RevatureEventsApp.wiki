@@ -97,3 +97,7 @@ Here is a picture of our ERD showing the relationships of these tables and entit
   * **Controller Layer**:
 
 ## Front-End Implementation
+Our front end consists predominantly of Angular 6 which we use for the page routing, front end logic, and displaying information. Within Angular, we use:
+  * Services to control data flow to and from the from the back end. All HTTP requests are made in the service layer
+  * Components to modularize our web site's visual components
+  * App routing to display our page's current view, as per the one-page application methodology of Angular
